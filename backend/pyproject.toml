@@ -64,7 +64,7 @@ unreachable-except-clause = "error"
 untyped-import = "error"
 
 [tool.pytest.ini_options]
-addopts = "-sv --random-order --capture=tee-sys"
+addopts = "-v --random-order --capture=tee-sys"
 
 [tool.poe.tasks]
 test = "pytest tests"

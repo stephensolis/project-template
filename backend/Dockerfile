@@ -25,10 +25,6 @@ ENV VERSION=$VERSION
 
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 
-# Install runtime dependencies
-RUN apk add --no-cache \
-    postgresql-libs
-
 WORKDIR /app
 COPY --from=builder --chown=appuser:appgroup /app/.venv /app/.venv
 ENV PATH="/app/.venv/bin:$PATH"

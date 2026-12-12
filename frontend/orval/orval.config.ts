@@ -1,14 +1,9 @@
 import { defineConfig } from "orval";
 
-import transformer from "./transformer";
-
 export default defineConfig({
   api: {
     input: {
-      target: "http://127.0.0.1:14001/openapi.json",
-      override: {
-        transformer
-      }
+      target: "http://127.0.0.1:14001/openapi.json"
     },
     output: {
       mode: "tags-split",

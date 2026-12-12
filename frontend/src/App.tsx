@@ -1,9 +1,8 @@
-import React from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router";
 
 import Home from "./pages/Home.tsx";
 
-const App: React.FC = () => (
+const App = () => (
   <BrowserRouter>
     <Routes>
       <Route path="/" element={<Home />} />
